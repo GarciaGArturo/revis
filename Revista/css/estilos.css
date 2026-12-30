@@ -1,0 +1,9 @@
+:root {
+  --bs-body-font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+:root {
+  --bs-body-color: #0f172a; /* tu color */
+}
