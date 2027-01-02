@@ -1,11 +1,372 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es" data-bs-theme="auto">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+  <meta name="generator" content="Astro v5.18.2">
+
+  <title>Revista Demo</title>
+
+  <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/album/">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- 1. Fuente legal desde Google Fonts (ej. Arimo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- 2. Bootstrap CSS -->
+  <!--  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+
+  <!-- 3. Tu CSS personalizado -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+  <!-- favicon -->
+  <link rel="apple-touch-icon" href="/docs/5.3/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
+  <link rel="icon" href="/docs/5.3/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/docs/5.3/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
+  <link rel="manifest" href="/docs/5.3/assets/img/favicons/manifest.json">
+  <link rel="mask-icon" href="/docs/5.3/assets/img/favicons/safari-pinned-tab.svg" color="#712cf9">
+  <link rel="icon" href="/docs/5.3/assets/img/favicons/favicon.ico">
+  <!-- /favicon -->
+  <meta name="theme-color" content="#712cf9">
+  <style>
+    .bd-placeholder-img {
+      font-size: 1.125rem;
+      text-anchor: middle;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none
+    }
+
+    @media(min-width:768px) {
+      .bd-placeholder-img-lg {
+        font-size: 3.5rem
+      }
+    }
+
+    .b-example-divider {
+      width: 100%;
+      height: 3rem;
+      background-color: #0000001a;
+      border: solid rgba(0, 0, 0, .15);
+      border-width: 1px 0;
+      box-shadow: inset 0 .5em 1.5em #0000001a, inset 0 .125em .5em #00000026
+    }
+
+    .b-example-vr {
+      flex-shrink: 0;
+      width: 1.5rem;
+      height: 100vh
+    }
+
+    .bi {
+      vertical-align: -.125em;
+      fill: currentColor
+    }
+
+    .nav-scroller {
+      position: relative;
+      z-index: 2;
+      height: 2.75rem;
+      overflow-y: hidden
+    }
+
+    .nav-scroller .nav {
+      display: flex;
+      flex-wrap: nowrap;
+      padding-bottom: 1rem;
+      margin-top: -1px;
+      overflow-x: auto;
+      text-align: center;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch
+    }
+
+    .btn-bd-primary {
+      --bd-violet-bg: #712cf9;
+      --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+      --bs-btn-font-weight: 600;
+      --bs-btn-color: var(--bs-white);
+      --bs-btn-bg: var(--bd-violet-bg);
+      --bs-btn-border-color: var(--bd-violet-bg);
+      --bs-btn-hover-color: var(--bs-white);
+      --bs-btn-hover-bg: #6528e0;
+      --bs-btn-hover-border-color: #6528e0;
+      --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+      --bs-btn-active-color: var(--bs-btn-hover-color);
+      --bs-btn-active-bg: #5a23c8;
+      --bs-btn-active-border-color: #5a23c8
+    }
+
+    .bd-mode-toggle {
+      z-index: 1500
+    }
+
+    .bd-mode-toggle .bi {
+      width: 1em;
+      height: 1em
+    }
+
+    .bd-mode-toggle .dropdown-menu .active .bi {
+      display: block !important
+    }
+  </style>
 </head>
+
 <body>
-  <h1>Hola</h1>
+  <main class="mx-auto" style="max-width: 540px;">
+    <header>
+      <div class="row">
+        <div class="mx-auto">
+          <img src="revista-zonalaestancia-516.png" class="p-4 mt-2 mb-3 animate__animated animate__bounce"
+            style="width: 100%; background-color: #D90429;" alt="Logo Revista ZonaLaEstancia.com" />
+          <!-- <h1 class=""></h1> -->
+          <p class="h4 fst-italic px-3 animate__animated animate__backInDown">Lo mejor de La Estancia,
+            a un toque</p>
+          <p class="small text-body-secondary px-3">Enero 2027 · Edición Mensual Digital</p>
+          <hr />
+        </div>
+      </div>
+    </header>
+    <div id="lider">
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="imgdemo/porada.webp" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="imgdemo/lider-1.webp" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="imgdemo/lider-2.webp" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="imgdemo/lider-3.webp" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div id="crecimiento">
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="imgdemo/crecimiento-1.webp" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="imgdemo/crecimiento-2.webp" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="imgdemo/crecimiento-3.webp" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="imgdemo/crecimiento-4.webp" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div id="540">
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="https://placehold.co/1080x540?text=540\nSemilla-1" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="https://placehold.co/1080x540?text=540\nSemilla-2" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="https://placehold.co/1080x540?text=540\nSemilla-3" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="https://placehold.co/1080x540?text=540\nSemilla-4" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="https://placehold.co/1080x540?text=540\nSemilla-5" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 mx-auto text-center container">
+        <div class="card mx-auto">
+          <img src="https://placehold.co/1080x540?text=540\nSemilla-6" class="card-img-top" alt="...">
+          <div class="card-body text-start">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div id="micro">
+      <section class="py-2 mx-auto text-center container">
+        <div class="card mx-auto">
+          <div class="card-body text-start">
+            <p class="card-text">Micro 1 - Solo texto 30 palabras Lorem Ipsum is simply dummy text of the printing and
+              typesetting industry. Lorem Ipsum has been the industry's standard text
+              <a href="#" class="fw-bold">Enlace a WhatsApp
+                WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="py-2 mx-auto text-center container">
+        <div class="card mx-auto">
+          <div class="card-body text-start">
+            <p class="card-text">Micro 2 - Solo texto 30 palabras Lorem Ipsum is simply dummy text of the printing and
+              typesetting industry. Lorem Ipsum has been the industry's standard text
+              <a href="#" class="fw-bold">Enlace a WhatsApp
+                WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="py-2 mx-auto text-center container">
+        <div class="card mx-auto">
+          <div class="card-body text-start">
+            <p class="card-text">Micro 3 - Solo texto 30 palabras Lorem Ipsum is simply dummy text of the printing and
+              typesetting industry. Lorem Ipsum has been the industry's standard text
+              <a href="#" class="fw-bold">Enlace a WhatsApp
+                WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="py-2 mx-auto text-center container">
+        <div class="card mx-auto">
+          <div class="card-body text-start">
+            <p class="card-text">Micro 4 - Solo texto 30 palabras Lorem Ipsum is simply dummy text of the printing and
+              typesetting industry. Lorem Ipsum has been the industry's standard text
+              <a href="#" class="fw-bold">Enlace a WhatsApp
+                WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="text-body-secondary py-5 mx-auto" style="max-width: 540px;">
+    <div class="container small text-secondary">
+      <p><span class="fw-bold">Descargo:</span> Las publicaciones promocionales son anuncios comerciales pagados.
+        La página de Facebook “Colonia La Estancia” / “Zona La Estancia” se limita a
+        compartir la información. El anunciante, identificado en cada publicación,
+        es responsable del contenido y de los productos o servicios ofrecidos.
+        Nos reservamos el derecho de decidir qué publicaciones difundir.</p>
+    </div>
+    <div class="container">
+      <p class="float-end mb-1"><button type="button" class="btn btn-outline-primary"><a href="#"><i
+              class="bi bi-arrow-up-short"></i></a></button>
+      </p>
+      <p class="mb-1 small">Copyright 2027 &copy; ZonaLaEstancia.com by Paty Hernández. <br />Todos los derechos
+        reservados
+      </p>
+      <p class="mb-0 text-center"><a href="/">Aviso de Privacidad</a> |
+        <a href="/">Términos y condiciones</a> |
+        <a href="/">Contacto</a>.
+      </p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
 </body>
+
 </html>
